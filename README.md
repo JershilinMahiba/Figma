@@ -152,7 +152,6 @@ Figma
 
 
 <img width="1920" height="1080" alt="Screenshot (263)" src="https://github.com/user-attachments/assets/b620b4ae-7b0c-4a4c-9dcd-1535e816316c" />
-<img width="1920" height="1080" alt="Screenshot (264)" src="https://github.com/user-attachments/assets/aa7b5568-4072-4860-a60f-2573abc487a2" />
 <img width="1920" height="1080" alt="Screenshot (265)" src="https://github.com/user-attachments/assets/ce07611f-cd01-4926-8f59-f964216d38cf" />
 
 
